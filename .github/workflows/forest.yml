@@ -1,0 +1,26 @@
+name: Grow the forest
+on:
+  schedule:
+    - cron: "20 1 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+concurrency: forest
+jobs:
+  grow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Plant a tree for each active day
+        run: node scripts/forest.mjs out
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Publish to the output branch
+        run: |
+          cd out
+          git init -q -b output
+          git add .
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Grow the forest"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" output

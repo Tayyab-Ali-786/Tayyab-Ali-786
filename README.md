@@ -1,132 +1,80 @@
-<div align="center">
+<a href="https://tayyabalirashid.me">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Tayyab-Ali-786/Tayyab-Ali-786/main/assets/hero-phone.svg">
+    <img src="assets/hero.svg" width="100%" alt="Tayyab Ali Rashid. Reality in, anything out. Pip, a small anime guide, stands in a flooded valley while giant screens float past and turn it into other worlds. Click to visit the portfolio.">
+  </picture>
+</a>
 
-<a href="https://tayyabalirashid.me"><img src="assets/svg/hero.svg" width="100%" alt="Tayyab Ali Rashid — engineering real-time AI products"/></a>
+I'm Tayyab, a full-stack developer who specialises in live video. I build the parts of a product where milliseconds matter: live video, AI pipelines, and the SaaS around them.
 
-<a href="mailto:tayyabalirashid3@gmail.com"><img src="assets/svg/buttons/email.svg" height="44" alt="Hire me"/></a>&nbsp;
-<a href="https://www.linkedin.com/in/tayyab-ali-rashid-a471a7309/"><img src="assets/svg/buttons/linkedin.svg" height="44" alt="LinkedIn"/></a>&nbsp;
-<a href="https://www.upwork.com/freelancers/~0123585ca8987bac94"><img src="assets/svg/buttons/upwork.svg" height="44" alt="Upwork"/></a>&nbsp;
-<a href="https://github.com/Tayyab-Ali-786?tab=repositories"><img src="assets/svg/buttons/github.svg" height="44" alt="All repositories"/></a>
+**[Walk&nbsp;through&nbsp;my&nbsp;portfolio](https://tayyabalirashid.me)** &nbsp; **[Hire&nbsp;me&nbsp;on&nbsp;Upwork](https://www.upwork.com/freelancers/~0123585ca8987bac94)** &nbsp; **[LinkedIn](https://www.linkedin.com/in/tayyab-ali-rashid-a471a7309)** &nbsp; **[Email](mailto:tayyabalirashid3@gmail.com)**
 
-<img src="https://readme-typing-svg.demolab.com?font=Syne&weight=700&size=18&duration=2600&pause=1200&color=FFFFFF&center=true&vCenter=true&width=880&lines=STREAMING+LATENCY%3A+~600MS+%E2%86%92+UNDER+33MS;GO+%C2%B7+PION+%C2%B7+WEBRTC+%C2%B7+GRPC;LEADING+SMOKESCREEN+%C2%B7+LIVE+AI+VIDEO+SAAS;NEXT.JS+%C2%B7+NODE.JS+%C2%B7+SUPABASE+%C2%B7+GPU+INFRA;OPEN+TO+REMOTE+ROLES+%26+FREELANCE" alt="Typing intro"/>
+## Go live as any character
 
-<a href="https://tayyabalirashid.me"><b>PORTFOLIO ↗︎</b></a> &nbsp;·&nbsp; <a href="#projects"><b>PROJECTS</b></a> &nbsp;·&nbsp; <a href="#experience"><b>EXPERIENCE</b></a> &nbsp;·&nbsp; <a href="#about"><b>ABOUT</b></a> &nbsp;·&nbsp; <a href="#stack"><b>STACK</b></a> &nbsp;·&nbsp; <a href="#education"><b>EDUCATION</b></a> &nbsp;·&nbsp; <a href="#activity"><b>ACTIVITY</b></a>
+<a href="https://smokescreenapp.com">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Tayyab-Ali-786/Tayyab-Ali-786/main/assets/smokescreen-phone.svg">
+    <img src="assets/smokescreen.svg" width="100%" alt="Pip waves and jumps once, as herself and as three other characters in three other worlds, all moving together.">
+  </picture>
+</a>
 
-</div>
+**[SmokeScreen](https://smokescreenapp.com)** turns your webcam into a character in a scene you choose, live, and other apps see it as a normal camera. I lead development at JayTech Elite Firm and built most of it.
 
-<a id="projects"></a>
-<img src="assets/svg/headings/projects.svg" width="100%" alt="01 What I build"/>
+- **It keeps going when an AI engine fails.** The live pipeline can use more than one, and falls back to another automatically.
+- **You only pay while you're live.** Credits are counted by the second, and only while the AI is running.
+- **One camera, several apps.** I built a virtual camera and a Windows desktop app, so the result shows up wherever a webcam would.
+- **No payment is counted twice.** Card and crypto payments go through a confirm step, and anything still pending is checked again.
 
-<a href="https://github.com/Tayyab-Ali-786/web_stream"><img src="assets/svg/projects/streaming.svg" width="100%" alt="Low-latency WebRTC stack"/></a>
+## 600 ms late, now 33
 
-A Go streaming server on **Pion WebRTC** that ingests H.264 from **GStreamer** over UDP/RTP and broadcasts it to browsers. Its **Frame-Aware Metronome** assembles complete access units before bursting RTP, which took latency from **~600ms to under 33ms**. It also has a packet interceptor and jitter buffer. The Next.js viewer's `useStreamSession` hook owns the whole WebRTC lifecycle: SDP signaling, ICE queuing, adaptive jitter buffering, codec negotiation, freeze detection and auto-reconnect.
+<a href="https://github.com/Tayyab-Ali-786/web_stream">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Tayyab-Ali-786/Tayyab-Ali-786/main/assets/streaming-phone.svg">
+    <img src="assets/streaming.svg" width="100%" alt="The same shaky video on two screens. Sent one packet at a time, the picture is late and falls to pieces. Sent as whole frames, it stays in one piece.">
+  </picture>
+</a>
 
-[**Server — web_stream ↗︎**](https://github.com/Tayyab-Ali-786/web_stream) &nbsp;·&nbsp; [**Viewer — web ↗︎**](https://github.com/Tayyab-Ali-786/web)
+A video server in Go that takes H.264 from a camera and sends it to any number of browsers over WebRTC.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Tayyab-Ali-786/ajaia-docs"><img src="assets/svg/projects/ajaia.svg" width="100%" alt="Ajaia Docs"/></a>
-<br/>Create, format, autosave and share docs as viewer or editor. Version numbers on every save give a <b>409 "Reload"</b> instead of silent overwrites, plus full version history with restore, <code>.docx</code>/<code>.md</code> import and Markdown export. Postgres in prod, PGlite (WASM) in tests.
-<br/><a href="https://github.com/Tayyab-Ali-786/ajaia-docs"><b>Code ↗︎</b></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://chattify-seven.vercel.app"><img src="assets/svg/projects/chattify.svg" width="100%" alt="Chattify"/></a>
-<br/>Peer-to-peer chat rooms over WebRTC data channels, end-to-end encrypted with the Web Crypto API. Each peer derives a shared key via <b>ECDH P-256</b> and encrypts messages with <b>AES-GCM</b>, so the server never sees plaintext. Includes a JWT auth server.
-<br/><a href="https://chattify-seven.vercel.app"><b>Live ↗︎</b></a> &nbsp;·&nbsp; <a href="https://github.com/Tayyab-Ali-786/Chattify"><b>Code ↗︎</b></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://gdc-solution.vercel.app"><img src="assets/svg/projects/founderbrain.svg" width="100%" alt="Founder Brain"/></a>
-<br/>An AI layer that watches founders' daily decisions and flags "coordination gaps", like sales promising a feature engineering just cut. Gemini checks each new action against Firestore history, and alerts land live via <code>onSnapshot</code>. Placed <b>5th of 17</b> at the Google AI Hackathon.
-<br/><a href="https://gdc-solution.vercel.app"><b>Live ↗︎</b></a> &nbsp;·&nbsp; <a href="https://github.com/Tayyab-Ali-786/GDC_Solution"><b>Code ↗︎</b></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/Tayyab-Ali-786/ShippiFy"><img src="assets/svg/projects/cartx.svg" width="100%" alt="CARTX"/></a>
-<br/>A MERN e-commerce store with product categories, auth and password reset, cart management, Cloudinary images and <b>Stripe</b> checkout. React + TypeScript client with Tailwind and React Query.
-<br/><a href="https://github.com/Tayyab-Ali-786/ShippiFy"><b>Code ↗︎</b></a>
-</td>
-</tr>
-</table>
+One 1080p frame is split into 20 to 50 packets. Sending one packet per tick meant each frame took hundreds of milliseconds to arrive. Now the server waits for the whole frame, then sends every packet in one burst.
 
-**More projects**
+I used the same idea at Huvio AI, where I took over a stream that had been broken for over a month and fixed seven production bugs.
 
-| Project | What it is | Built with | Links |
-|:--|:--|:--|:--|
-| **Prepify** | AI mock interviews with a real-time voice agent | Next.js · OpenAI · Vapi | [Live](https://ai-mock-interview-lake-two.vercel.app) · [Code](https://github.com/Tayyab-Ali-786/Ai_Mock_Interview) |
-| **FIFA Match Analytics** | Stats dashboard over 128 World Cup matches with a linear-regression goal predictor | Next.js · Node · Python | [Code](https://github.com/Tayyab-Ali-786/Data_Analyzer) |
-| **Smart Campus Graph** | Campus navigation and door-access system on weighted graphs | C++ | [Code](https://github.com/Tayyab-Ali-786/SmartCampusGraphSystem) |
-| **Brick Buster** | Breakout clone written in x86 Assembly | Assembly | [Code](https://github.com/Tayyab-Ali-786/Brick-Buster) |
+**[Server,&nbsp;in&nbsp;Go](https://github.com/Tayyab-Ali-786/web_stream)** &nbsp; **[Viewer,&nbsp;in&nbsp;TypeScript](https://github.com/Tayyab-Ali-786/web)**
 
-<a id="experience"></a>
-<img src="assets/svg/headings/experience.svg" width="100%" alt="02 Where I ship"/>
+## More things I've built
 
-<img src="assets/svg/projects/huvio.svg" width="100%" alt="Huvio AI"/>
+- **[Chattify](https://chattify-seven.vercel.app)** is private chat, straight from browser to browser. Messages are encrypted before they leave, so the server can't read them. [Code](https://github.com/Tayyab-Ali-786/Chattify)
+- **[Founder Brain](https://gdc-solution.vercel.app)** warns a team when two of its decisions clash, like sales promising a feature that engineering just cut. 5th of 17 teams at the Google AI Hackathon on my campus. [Code](https://github.com/Tayyab-Ali-786/GDC_Solution)
+- **[Ajaia Docs](https://github.com/Tayyab-Ali-786/ajaia-docs)** is a shared document editor that never overwrites someone else's edits, and keeps every version.
+- **[Brick Buster](https://github.com/Tayyab-Ali-786/Brick-Buster)** is a Breakout game written in x86 Assembly. The whole thing is about 5 KB.
 
-**Full-Stack & Streaming Engineer · Huvio AI.** I took over a gRPC-based WebRTC pipeline that had been broken for over a month. It had no reconnect logic, hardcoded TURN credentials, drip-fed packets and zero observability. I redesigned the pacing, fixed 7 production bugs (IDR detection, buffer depth, auth middleware, auto-reconnect and more), and added a gRPC simulator for testing against production frames.
-
-<a href="https://smokescreenapp.com"><img src="assets/svg/projects/smokescreen.svg" width="100%" alt="SmokeScreen"/></a>
-
-**Lead Full-Stack Developer · JayTech Elite Firm.** I lead development of **SmokeScreen** and built most of it. Creators go live as any character, in any scene, and stream it to TikTok, OBS and more. My work runs from the live AI video pipeline to the Electron desktop app, voice cloning, photo-to-video, AI photo editing, moving V1 users to a new Supabase database, and Flutterwave, Squadco and crypto payments.
-
-[**Visit SmokeScreen ↗︎**](https://smokescreenapp.com)
-
-<a id="about"></a>
-<img src="assets/svg/headings/about.svg" width="100%" alt="03 Who I am"/>
-
-### I build the parts of a product where milliseconds matter — live video, AI pipelines, and the SaaS around them.
-
-I'm a **Full-Stack Developer and Real-Time Video Streaming Engineer**. One side of my work is **WebRTC, gRPC and Go** pipelines. The other is **Next.js, Node.js and Supabase** products, plus the payments, GPU infra and production debugging it takes to ship them.
-
-📍 Lahore / Faisalabad, Pakistan &nbsp;·&nbsp; 🎓 BSCS @ FAST-NUCES &nbsp;·&nbsp; ⚡ Top Rated on Upwork &nbsp;·&nbsp; 🌍 Open to remote roles
-
-<img src="assets/svg/strengths.svg" width="100%" alt="What I do best"/>
-
-<a id="stack"></a>
-<img src="assets/svg/headings/stack.svg" width="100%" alt="04 My stack"/>
-
-<img src="assets/svg/stack/streaming.svg" width="100%" alt="Real-time and media"/>
-
-<p>
-<img src="assets/svg/stack/languages.svg" width="49%" alt="Languages"/>
-<img src="assets/svg/stack/ai.svg" width="49%" alt="AI and voice"/>
-</p>
-<p>
-<img src="assets/svg/stack/frontend.svg" width="49%" alt="Frontend"/>
-<img src="assets/svg/stack/backend.svg" width="49%" alt="Backend and data"/>
-</p>
-<p>
-<img src="assets/svg/stack/payments.svg" width="49%" alt="Payments"/>
-<img src="assets/svg/stack/infra.svg" width="49%" alt="Infra and DevOps"/>
-</p>
-
-<a id="education"></a>
-<img src="assets/svg/headings/education.svg" width="100%" alt="05 How I learn"/>
-
-### 🎓 BS Computer Science — FAST-NUCES, Chiniot-Faisalabad Campus
-`Batch Fall-2024`
-
-| Program | Issuer |
-|:--|:--|
-| **Generative AI Training — Cohort 3** | Pak Angels |
-| **Technical Internship — January 2026 Batch** | CodeAlpha |
-| **Google AI Hackathon — 5th of 17 teams** | FAST-NUCES CFD |
-
-<a id="activity"></a>
-<img src="assets/svg/headings/activity.svg" width="100%" alt="06 On GitHub"/>
-
-<p align="center">
-<img src="https://streak-stats.demolab.com/?user=Tayyab-Ali-786&hide_border=true&border_radius=18&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=A3A3A3&dates=737373&stroke=262626" width="80%" alt="GitHub streak"/>
-</p>
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tayyab-Ali-786&bg_color=000000&color=A3A3A3&line=FFFFFF&point=FFFFFF&area=true&area_color=FFFFFF&hide_border=true&radius=18" width="100%" alt="Contribution activity"/>
-</p>
+## My year on GitHub
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tayyab-Ali-786/Tayyab-Ali-786/output/snake-dark.svg"/>
-  <img src="https://raw.githubusercontent.com/Tayyab-Ali-786/Tayyab-Ali-786/output/snake-light.svg" width="100%" alt="Snake eating my contribution graph"/>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tayyab-Ali-786/Tayyab-Ali-786/output/forest-phone-night.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Tayyab-Ali-786/Tayyab-Ali-786/output/forest-phone-day.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tayyab-Ali-786/Tayyab-Ali-786/output/forest-night.svg">
+  <img src="https://raw.githubusercontent.com/Tayyab-Ali-786/Tayyab-Ali-786/output/forest-day.svg" width="100%" alt="My contributions in the last year as a forest, with one tree for each active day.">
 </picture>
 
-<a href="mailto:tayyabalirashid3@gmail.com"><img src="assets/svg/contact.svg" width="100%" alt="Contact: tayyabalirashid3@gmail.com"/></a>
+The forest regrows every day, and Pip walks through it. [See how it's drawn](scripts/forest.mjs).
 
-<p align="center"><img src="https://komarev.com/ghpvc/?username=Tayyab-Ali-786&color=000000&style=flat-square&label=PROFILE+VIEWS" alt="Profile views"/></p>
+## Where I am
+
+| Since | |
+|:--|:--|
+| March 2026 | Real-time video streaming engineer, **Huvio AI** |
+| January 2026 | Lead full-stack developer on SmokeScreen, **JayTech Elite Firm** |
+| 2024 | BS Computer Science, **FAST-NUCES**, Pakistan |
+
+**For video:** Go, WebRTC, gRPC, GStreamer, H.264<br>
+**For products:** TypeScript, React, Next.js, Node.js, Electron, Supabase, PostgreSQL<br>
+**For AI:** Python, OpenAI, Gemini
+
+<a href="mailto:tayyabalirashid3@gmail.com">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Tayyab-Ali-786/Tayyab-Ali-786/main/assets/contact-phone.svg">
+    <img src="assets/contact.svg" width="100%" alt="What do you need? Email tayyabalirashid3@gmail.com. Pip and her friends wave goodbye at sunset.">
+  </picture>
+</a>
