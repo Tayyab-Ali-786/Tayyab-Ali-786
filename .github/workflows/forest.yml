@@ -12,7 +12,7 @@ jobs:
   grow:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Plant a tree for each active day
         run: node scripts/forest.mjs out
         env:
