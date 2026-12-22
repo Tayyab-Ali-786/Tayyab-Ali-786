@@ -1,15 +1,15 @@
 <div align="center">
 
-<a href="https://github.com/Tayyab-Ali-786"><img src="assets/svg/hero.svg" width="100%" alt="Tayyab Ali Rashid — engineering real-time AI products"/></a>
+<a href="https://tayyabalirashid.me"><img src="assets/svg/hero.svg" width="100%" alt="Tayyab Ali Rashid — engineering real-time AI products"/></a>
 
 <a href="mailto:tayyabalirashid3@gmail.com"><img src="assets/svg/buttons/email.svg" height="44" alt="Hire me"/></a>&nbsp;
 <a href="https://www.linkedin.com/in/tayyab-ali-rashid-a471a7309/"><img src="assets/svg/buttons/linkedin.svg" height="44" alt="LinkedIn"/></a>&nbsp;
 <a href="https://www.upwork.com/freelancers/~0123585ca8987bac94"><img src="assets/svg/buttons/upwork.svg" height="44" alt="Upwork"/></a>&nbsp;
 <a href="https://github.com/Tayyab-Ali-786?tab=repositories"><img src="assets/svg/buttons/github.svg" height="44" alt="All repositories"/></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Syne&weight=700&size=18&duration=2600&pause=1200&color=FFFFFF&center=true&vCenter=true&width=880&lines=STREAMING+LATENCY%3A+~600MS+%E2%86%92+UNDER+33MS;GO+%C2%B7+PION+%C2%B7+WEBRTC+%C2%B7+GRPC;BUILT+SMOKESCREEN+V2+SOLO+%E2%80%94+LIVE+AI+VIDEO+SAAS;NEXT.JS+%C2%B7+NODE.JS+%C2%B7+SUPABASE+%C2%B7+GPU+INFRA;OPEN+TO+REMOTE+ROLES+%26+FREELANCE" alt="Typing intro"/>
+<img src="https://readme-typing-svg.demolab.com?font=Syne&weight=700&size=18&duration=2600&pause=1200&color=FFFFFF&center=true&vCenter=true&width=880&lines=STREAMING+LATENCY%3A+~600MS+%E2%86%92+UNDER+33MS;GO+%C2%B7+PION+%C2%B7+WEBRTC+%C2%B7+GRPC;LEADING+SMOKESCREEN+%C2%B7+LIVE+AI+VIDEO+SAAS;NEXT.JS+%C2%B7+NODE.JS+%C2%B7+SUPABASE+%C2%B7+GPU+INFRA;OPEN+TO+REMOTE+ROLES+%26+FREELANCE" alt="Typing intro"/>
 
-<a href="#projects"><b>PROJECTS</b></a> &nbsp;·&nbsp; <a href="#experience"><b>EXPERIENCE</b></a> &nbsp;·&nbsp; <a href="#about"><b>ABOUT</b></a> &nbsp;·&nbsp; <a href="#stack"><b>STACK</b></a> &nbsp;·&nbsp; <a href="#education"><b>EDUCATION</b></a> &nbsp;·&nbsp; <a href="#activity"><b>ACTIVITY</b></a>
+<a href="https://tayyabalirashid.me"><b>PORTFOLIO ↗︎</b></a> &nbsp;·&nbsp; <a href="#projects"><b>PROJECTS</b></a> &nbsp;·&nbsp; <a href="#experience"><b>EXPERIENCE</b></a> &nbsp;·&nbsp; <a href="#about"><b>ABOUT</b></a> &nbsp;·&nbsp; <a href="#stack"><b>STACK</b></a> &nbsp;·&nbsp; <a href="#education"><b>EDUCATION</b></a> &nbsp;·&nbsp; <a href="#activity"><b>ACTIVITY</b></a>
 
 </div>
 
@@ -25,9 +25,9 @@ A Go streaming server on **Pion WebRTC** that ingests H.264 from **GStreamer** o
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://ajaia-docs-mpvh.onrender.com"><img src="assets/svg/projects/ajaia.svg" width="100%" alt="Ajaia Docs"/></a>
+<a href="https://github.com/Tayyab-Ali-786/ajaia-docs"><img src="assets/svg/projects/ajaia.svg" width="100%" alt="Ajaia Docs"/></a>
 <br/>Create, format, autosave and share docs as viewer or editor. Version numbers on every save give a <b>409 "Reload"</b> instead of silent overwrites, plus full version history with restore, <code>.docx</code>/<code>.md</code> import and Markdown export. Postgres in prod, PGlite (WASM) in tests.
-<br/><a href="https://ajaia-docs-mpvh.onrender.com"><b>Live ↗︎</b></a> &nbsp;·&nbsp; <a href="https://github.com/Tayyab-Ali-786/ajaia-docs"><b>Code ↗︎</b></a>
+<br/><a href="https://github.com/Tayyab-Ali-786/ajaia-docs"><b>Code ↗︎</b></a>
 </td>
 <td width="50%" valign="top">
 <a href="https://chattify-seven.vercel.app"><img src="assets/svg/projects/chattify.svg" width="100%" alt="Chattify"/></a>
@@ -65,9 +65,11 @@ A Go streaming server on **Pion WebRTC** that ingests H.264 from **GStreamer** o
 
 **Full-Stack & Streaming Engineer · Huvio AI.** I took over a gRPC-based WebRTC pipeline that had been broken for over a month. It had no reconnect logic, hardcoded TURN credentials, drip-fed packets and zero observability. I redesigned the pacing, fixed 7 production bugs (IDR detection, buffer depth, auth middleware, auto-reconnect and more), and added a gRPC simulator for testing against production frames.
 
-<img src="assets/svg/projects/smokescreen.svg" width="100%" alt="SmokeScreen V2"/>
+<a href="https://smokescreenapp.com"><img src="assets/svg/projects/smokescreen.svg" width="100%" alt="SmokeScreen"/></a>
 
-**Lead Full-Stack Developer · JayTech Elite Firm.** I built **SmokeScreen V2** end to end on my own: frontend, backend and database, with voice cloning, photo-to-video, AI photo editing and a low-latency face-swap pipeline. I also shipped the Electron desktop app, migrated V1 users to a new Supabase database, and integrated Flutterwave, Squadco and crypto payments. It's at **~25,000 users** and growing.
+**Lead Full-Stack Developer · JayTech Elite Firm.** I lead development of **SmokeScreen** and built most of it. Creators go live as any character, in any scene, and stream it to TikTok, OBS and more. My work runs from the live AI video pipeline to the Electron desktop app, voice cloning, photo-to-video, AI photo editing, moving V1 users to a new Supabase database, and Flutterwave, Squadco and crypto payments.
+
+[**Visit SmokeScreen ↗︎**](https://smokescreenapp.com)
 
 <a id="about"></a>
 <img src="assets/svg/headings/about.svg" width="100%" alt="03 Who I am"/>
