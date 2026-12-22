@@ -18,14 +18,14 @@ I'm Tayyab, a full-stack developer who specialises in live video. I build the pa
   </picture>
 </a>
 
-**[SmokeScreen](https://smokescreenapp.com)** turns your webcam into a character in a scene you choose, live, and other apps see it as a normal camera. I lead development at JayTech Elite Firm and built most of it.
+**[SmokeScreen](https://smokescreenapp.com)** turns your webcam into a character in a scene you choose, live. I lead development at JayTech Elite Firm and built most of it.
 
 - **It keeps going when an AI engine fails.** The live pipeline can use more than one, and falls back to another automatically.
-- **You only pay while you're live.** Credits are counted by the second, and only while the AI is running.
-- **One camera, several apps.** I built a virtual camera and a Windows desktop app, so the result shows up wherever a webcam would.
+- **Live credits stop when the AI stops.** They're counted by the second, and only while it's running.
+- **It works where you stream.** OBS, Twitch, YouTube and TikTok all take it. I built the Windows desktop app and a virtual camera for it.
 - **No payment is counted twice.** Card and crypto payments go through a confirm step, and anything still pending is checked again.
 
-## 600 ms late, now 33
+## 600 ms down to 33
 
 <a href="https://github.com/Tayyab-Ali-786/web_stream">
   <picture>
@@ -36,7 +36,7 @@ I'm Tayyab, a full-stack developer who specialises in live video. I build the pa
 
 A video server in Go that takes H.264 from a camera and sends it to any number of browsers over WebRTC.
 
-One 1080p frame is split into 20 to 50 packets. Sending one packet per tick meant each frame took hundreds of milliseconds to arrive. Now the server waits for the whole frame, then sends every packet in one burst.
+One 1080p frame is split into 20 to 50 packets. Sending one packet every 33 ms meant each frame took hundreds of milliseconds to get out. Now the server waits for the whole frame, then sends every packet in one burst. That cut the time inside the server from about 600 ms to under 33.
 
 I used the same idea at Huvio AI, where I took over a stream that had been broken for over a month and fixed seven production bugs.
 
@@ -44,10 +44,10 @@ I used the same idea at Huvio AI, where I took over a stream that had been broke
 
 ## More things I've built
 
-- **[Chattify](https://chattify-seven.vercel.app)** is private chat, straight from browser to browser. Messages are encrypted before they leave, so the server can't read them. [Code](https://github.com/Tayyab-Ali-786/Chattify)
+- **[Chattify](https://github.com/Tayyab-Ali-786/Chattify)** is a video call app with chat, file sharing and a shared whiteboard. Video and files go straight from browser to browser.
 - **[Founder Brain](https://gdc-solution.vercel.app)** warns a team when two of its decisions clash, like sales promising a feature that engineering just cut. 5th of 17 teams at the Google AI Hackathon on my campus. [Code](https://github.com/Tayyab-Ali-786/GDC_Solution)
-- **[Ajaia Docs](https://github.com/Tayyab-Ali-786/ajaia-docs)** is a shared document editor that never overwrites someone else's edits, and keeps every version.
-- **[Brick Buster](https://github.com/Tayyab-Ali-786/Brick-Buster)** is a Breakout game written in x86 Assembly. The whole thing is about 5 KB.
+- **[Ajaia Docs](https://github.com/Tayyab-Ali-786/ajaia-docs)** is a shared document editor that never overwrites someone else's edits, and lets you go back to earlier versions.
+- **[Brick Buster](https://github.com/Tayyab-Ali-786/Brick-Buster)** is a Breakout game written in x86 Assembly. The finished game is about 5 KB.
 
 ## My year on GitHub
 
@@ -66,11 +66,11 @@ The forest regrows every day, and Pip walks through it. [See how it's drawn](scr
 |:--|:--|
 | March 2026 | Real-time video streaming engineer, **Huvio AI** |
 | January 2026 | Lead full-stack developer on SmokeScreen, **JayTech Elite Firm** |
-| 2024 | BS Computer Science, **FAST-NUCES**, Pakistan |
+| 2024 | Studying BS Computer Science at **FAST-NUCES**, Pakistan, until 2028 |
 
 **For video:** Go, WebRTC, gRPC, GStreamer, H.264<br>
 **For products:** TypeScript, React, Next.js, Node.js, Electron, Supabase, PostgreSQL<br>
-**For AI:** Python, OpenAI, Gemini
+**For AI:** Python, and Gemini in Founder Brain
 
 <a href="mailto:tayyabalirashid3@gmail.com">
   <picture>
